@@ -95,7 +95,7 @@ If the API rejects the tokens (`401`/`403`), the proxy logs in again automatical
 
 ## Building
 
-Requirements: Java 21 and Docker. Maven is provided via the wrapper.
+Requirements: Java 25 and Docker. Maven is provided via the wrapper.
 
 ```shell
 # run tests and build the JVM application
